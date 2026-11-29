@@ -151,24 +151,62 @@
 
 <!-- CONTACT: phone, WhatsApp and email. Change your details here -->
      <!-- GERMAN LESSON APPLICATION -->
+     <!-- GERMAN LESSON APPLICATION -->
 <section id="anmeldung" class="section">
     <div class="container">
         <h2>German Lessons – Anmeldung</h2>
+
         <p>
-            Interested in learning German? Fill in the application form below
-            and take your first step towards learning a new language!
+            Interested in learning German? Apply below and let's begin
+            your German language journey together!
         </p>
 
-        <iframe
-            src="https://elvis-n8n.app.n8n.cloud/form/dfd38f6e-d42e-4bf1-891d-e17a98f283b2"
-            title="German Lessons Application Form"
-            width="100%"
-            height="750"
-            style="border: none; border-radius: 10px;"
-            loading="lazy">
-        </iframe>
+        <form id="germanApplicationForm">
+
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName"
+                       placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="germanLevel">Current German Level</label>
+                <select id="germanLevel" name="germanLevel" required>
+                    <option value="">Select your level</option>
+                    <option value="Complete Beginner">Complete Beginner</option>
+                    <option value="A1">A1</option>
+                    <option value="A2">A2</option>
+                    <option value="B1">B1</option>
+                    <option value="B2">B2</option>
+                    <option value="C1">C1</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="preferredTime">Preferred Lesson Time</label>
+                <select id="preferredTime" name="preferredTime" required>
+                    <option value="">Select preferred time</option>
+                    <option value="Morning">Morning</option>
+                    <option value="Afternoon">Afternoon</option>
+                    <option value="Evening">Evening</option>
+                    <option value="Flexible">Flexible</option>
+                </select>
+            </div>
+
+            <button type="submit">Submit Application</button>
+
+            <p id="formMessage" role="status"></p>
+
+        </form>
     </div>
 </section>
+
 <section id="contact">
   <div class="wrap">
     <h2>Kontakt <small style="font-size:.5em;color:var(--muted);font-weight:500">· Get in touch</small></h2>
