@@ -203,3 +203,44 @@
   // Start: download and show the reviews when the page opens.
   load();
 })();
+// German Lesson Application Form
+const germanForm = document.getElementById("germanApplicationForm");
+
+if (germanForm) {
+    germanForm.addEventListener("submit", async function (event) {
+        event.preventDefault();
+
+        const message = document.getElementById("formMessage");
+        const button = germanForm.querySelector('button[type="submit"]');
+
+        const formData = new FormData(germanForm);
+        const data = new URLSearchParams(formData);
+
+        button.disabled = true;
+        button.textContent = "Submitting...";
+        message.textContent = "Please wait while we process your application.";
+
+        try {
+            const response = await fetch("https://elvis-n8n.app.n8n.cloud/webhook/german-student-registration", {
+                method: "POST",
+                body: data
+            });
+
+            if (!response.ok) {
+                throw new Error("Application submission failed.");
+            }
+
+            message.textContent = "Application submitted successfully! Please check your email.";
+            germanForm.reset();
+
+        } catch (error) {
+            message.textContent = "Something went wrong. Please try again later.";
+            console.error(error);
+
+        } finally {
+            button.disabled = false;
+            button.textContent = "Submit Application";
+        }
+    });
+}
+
