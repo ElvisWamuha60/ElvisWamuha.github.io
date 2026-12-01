@@ -213,7 +213,7 @@ nav div a:hover {
   font-weight: 700;
   color: #fff;
   background: linear-gradient(135deg,#0f2e3d,#1f6f78);
-  border: 5px solid var(--gold);
+  border: 5px solid var(--line);
 }
 
 .avatar img {
@@ -424,7 +424,7 @@ h2 {
   font-family: Fraunces,serif;
   font-size: clamp(2.4rem,6vw,3.8rem);
   font-weight: 700;
-  color: var(--accent);
+  color: rgb(9, 219, 9);
   line-height: 1;
 }
 
@@ -537,7 +537,7 @@ input, textarea, select {
   font-size: 1.2rem;
   font-weight: 700;
   text-decoration: none;
-  color: var(--accent);
+  color: rgb(20, 154, 20) ;
   word-break: break-all;
 }
 
