@@ -612,3 +612,15 @@ footer q {
     transform: none;
   }
 }
+
+/* Mobile layout fix */
+@media screen and (max-width: 760px) {
+  .techgrid,
+  .contact,
+  .reviews,
+  .levels,
+  .stats,
+  .proverbs {
+    grid-template-columns: 1fr !important;
+  }
+}
